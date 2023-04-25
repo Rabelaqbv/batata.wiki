@@ -28,4 +28,4 @@ Identação no python(TAB) significa um bloco de código, em outras linguagens d
 
  Resposta: https://github.com/Rabelaqbv/batata/blob/main/multiplicador.py
 
-2-
+2 - https://github.com/Rabelaqbv/batata/blob/main/idade2.py
