@@ -23,9 +23,28 @@ Para sair do prompt do python digite:
 
 Identação no python(TAB) significa um bloco de código, em outras linguagens de programação usa-se {} em python usa-se a identação
 `(TAB)`
-## 2 Exerecicios de Programação
+## 2-Exerecicios de Programação
 1 - Faça um programa que receba a como entrada dois números inteiros e faça a multiplicação entre esses dois números
 
  Resposta: https://github.com/Rabelaqbv/batata/blob/main/multiplicador.py
 
 2 - https://github.com/Rabelaqbv/batata/blob/main/idade2.py
+
+## 3-Jogo RENPY
+Perguntas:
+
+3.1 - O que é RENPY?
+
+R:Jogos de múltiplas escolhas, mas em 2d.
+
+3.2 - Como feito para instalar e criar um novo jogo no RENPY?
+
+R: Necessário instalar em um site Renpy, um arquivo com um jogo dentro(RENPY.EXE). Após isso, abrir o app e esperar a instalação.
+
+3.3 - Qual o comando para criar um novo personagem?
+
+R: "define [inicial do personagem] = Character("[coloque o nome do personagem]")"
+
+3.4 - Como exibir a fala do personagem?
+
+R:TAB [inicial do personagem] "Isso é um exemplo de fala!"
