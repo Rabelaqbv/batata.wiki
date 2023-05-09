@@ -82,3 +82,5 @@ label marry:
 C = 5 * ((F-32) / 9).
 
 5.3 - Faça um programa que peça para o usuário digite uma letra e verifique se a letra é vogal ou consoante
+
+R: https://github.com/Rabelaqbv/batata/blob/main/seravogal.py
